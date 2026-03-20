@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "members": {
+    "shared-lib": {
+      "url": "https://github.com/schickling-repros/2026-03-mr-shared-lib",
+      "ref": "main",
+      "commit": "bce53d6984ac91a71b129c8bba98a98e74dc53dc",
+      "pinned": false,
+      "lockedAt": "2026-03-20T00:00:00.000Z"
+    }
+  }
+}
